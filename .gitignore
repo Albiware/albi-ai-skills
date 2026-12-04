@@ -1,0 +1,13 @@
+# Built ZIPs (scripts/package-zips.sh); attach them to a release instead
+dist/
+*.zip
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local notes and settings-filled copies of a skill
+*.local.md

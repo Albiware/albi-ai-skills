@@ -1,0 +1,18 @@
+{
+  "name": "albi-ai-skills",
+  "version": "1.2.0",
+  "description": "AI skills for restoration companies on Albi: answer questions, weekly scorecard, customer sentiment, referral partners going quiet, SOP enforcement, adjuster rebuttals, WIP and close-out, tasks from the Project File Auditor and the Sales Coach, new lead intake, rebuild jobs from converted mitigation jobs, stale lead follow-up, and a builder for new skills.",
+  "author": {
+    "name": "Albi"
+  },
+  "homepage": "https://mcp.albiware.com/skills",
+  "keywords": [
+    "albi",
+    "restoration",
+    "skills",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "license": "CC-BY-NC-4.0"
+}

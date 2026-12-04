@@ -1,0 +1,19 @@
+{
+  "name": "albi",
+  "owner": {
+    "name": "Albi"
+  },
+  "metadata": {
+    "description": "Skills for restoration companies that run on Albi.",
+    "version": "1.2.0"
+  },
+  "plugins": [
+    {
+      "name": "albi-ai-skills",
+      "source": "./",
+      "description": "Every Albi skill: Ask Albi, CEO Weekly Scorecard, Customer Sentiment Analyzer, Referral Ghost Tracker, SOP Compliance Agent, Supplement and Rebuttal Drafter, WIP and Close-Out Agent, Project Auditor Tasks, Sales Coach Tasks, Lead Intake Agent, Rebuild Job Opener, Stale Lead Chaser, Albi Skill Builder.",
+      "version": "1.2.0",
+      "category": "productivity"
+    }
+  ]
+}
