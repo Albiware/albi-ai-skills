@@ -1,7 +1,7 @@
 {
   "name": "albi-ai-skills",
-  "version": "1.2.0",
-  "updated": "2026-12-04",
+  "version": "1.3.0",
+  "updated": "2026-12-14",
   "connector": {
     "name": "Albi",
     "url": "https://mcp.albiware.com/mcp",
@@ -18,7 +18,7 @@
       "for": "everyone on the team",
       "runs": "on demand",
       "writes": "notes, tasks, contacts, logged calls, date and staff changes, new jobs, each after a preview and a yes",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "ceo-weekly-scorecard",
@@ -28,7 +28,7 @@
       "for": "the owner",
       "runs": "every Monday 05:30 local",
       "writes": "nothing",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "customer-sentiment-analyzer",
@@ -38,7 +38,7 @@
       "for": "project managers",
       "runs": "every Monday 07:00 local, and on demand",
       "writes": "nothing",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "referral-ghost-tracker",
@@ -48,7 +48,7 @@
       "for": "sales",
       "runs": "every Monday 07:30 local, and on demand",
       "writes": "a logged call, only when the rep reports one, after a preview and a yes",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "sop-compliance-agent",
@@ -58,7 +58,7 @@
       "for": "production and project managers",
       "runs": "every morning 06:30 local",
       "writes": "the missing SOP steps as tasks, after a preview, unattended only when allowed at setup",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "supplement-rebuttal-drafter",
@@ -68,7 +68,7 @@
       "for": "project managers and estimators",
       "runs": "on demand, once per adjuster pushback",
       "writes": "one note per draft, after a preview and a yes; a mailbox draft, never a sent email",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "wip-close-out-agent",
@@ -78,7 +78,7 @@
       "for": "the production lead",
       "runs": "every Monday 06:00 local, and on demand",
       "writes": "nothing",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "project-auditor-tasks",
@@ -88,7 +88,7 @@
       "for": "operations leads and project managers",
       "runs": "the morning after each Project File Auditor run, and on demand",
       "writes": "one task per red or yellow job, after a preview, unattended only when allowed at setup",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "sales-coach-tasks",
@@ -98,7 +98,7 @@
       "for": "sales managers and reps",
       "runs": "the morning after each Sales Coach run, and on demand",
       "writes": "one task per rep who needs it and one for the sales manager, after a preview, unattended only when allowed at setup",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "lead-intake-agent",
@@ -108,7 +108,7 @@
       "for": "office managers and intake coordinators",
       "runs": "on demand, for each new lead",
       "writes": "the customer, the job, a note and a first-call task, each after a preview and a yes; never unattended",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "rebuild-job-opener",
@@ -118,7 +118,7 @@
       "for": "production leads and office managers",
       "runs": "on demand for one job; the waiting list every Monday 06:30 local",
       "writes": "one linked rebuild job, after a preview and a yes; a scheduled run only lists",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "stale-lead-chaser",
@@ -128,7 +128,7 @@
       "for": "sales managers, project managers and salespeople",
       "runs": "every Monday 07:00 local, and on demand",
       "writes": "one follow-up task per stale lead, after a preview, unattended only when allowed at setup; customer emails as mailbox drafts only",
-      "version": "1.2.0"
+      "version": "1.3.0"
     },
     {
       "id": "albi-skill-builder",
@@ -138,7 +138,7 @@
       "for": "anyone who wants a new Albi skill",
       "runs": "on demand",
       "writes": "nothing in Albi; it writes skill files",
-      "version": "1.2.0"
+      "version": "1.3.0"
     }
   ]
 }

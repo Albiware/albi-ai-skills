@@ -26,7 +26,7 @@ Twelve skills, plus the Albi Skill Builder, which makes new ones for your compan
 | [Project Auditor Tasks](skills/project-auditor-tasks/) | Operations lead, project managers | The morning after each Project File Auditor run | One task per red or yellow job, once allowed |
 | [Sales Coach Tasks](skills/sales-coach-tasks/) | Sales manager, reps | The morning after each Sales Coach run | One task per rep and one for the manager, once allowed |
 | [Lead Intake Agent](skills/lead-intake-agent/) | Office manager, intake | On demand, per new lead | The customer, job, note and first-call task, each after a preview and a yes |
-| [Rebuild Job Opener](skills/rebuild-job-opener/) | Production lead | On demand; waiting list every Monday 06:30 | One linked rebuild job, after a preview and a yes |
+| [Rebuild Job Opener](skills/rebuild-job-opener/) | Production lead | On demand, in a chat | One linked rebuild job, after a preview and a yes |
 | [Stale Lead Chaser](skills/stale-lead-chaser/) | Sales, project managers | Every Monday 07:00 | One follow-up task per stale lead, once allowed; emails as drafts only |
 | [Albi Skill Builder](skills/albi-skill-builder/) | Anyone who wants a new skill | On demand | No, it writes skill files |
 
@@ -106,8 +106,8 @@ cannot tell which relationships pay.
 
 **Rebuild Job Opener.** The rebuild is where most of the money on a loss is, and it starts with retyping
 everything from the mitigation job, or it does not start at all because nobody remembered. This skill opens
-the rebuild job in one step, copied, linked and numbered your way, and every Monday lists the converted jobs
-still waiting on one. Write the hand-off down once, and let the list prove it happens.
+the rebuild job in one step, copied, linked and numbered your way, and lists the converted jobs still waiting
+on one whenever you ask. Write the hand-off down once, and let the list prove it happens.
 
 **Stale Lead Chaser.** Most jobs you lose are not lost to a competitor. They are lost to silence: the estimate
 went out, nobody called, and the customer went with whoever did. Every Monday this skill finds the leads that
@@ -132,13 +132,24 @@ the reminding. You keep the decisions.
    prompt from [INSTALL.md](INSTALL.md). Coding assistants save it themselves. Chat assistants either save it
    or tell you the exact clicks.
 
-Then say **"run setup"** once. The skill reads your Albi setup, asks only what it cannot find, shows you a
-draft run, and saves your answers inside the file. After that, say **"run"**.
+In ChatGPT there is a shorter way: add the **Albi** plugin from ChatGPT's plugin directory. It brings the Albi
+connector and every skill.
+
+Then, for a skill that needs setup, say **"run setup"** once. The skill reads your Albi setup, asks only what it
+cannot find, and shows you a draft run. When you say "keep", it saves your answers inside the file. If it can't
+change its own file, as in a chat app or the Albi plugin in ChatGPT, it gives you your own copy with your
+answers filled in: saved as a skill, or as a ZIP to upload. Use that copy from then on. After that, say
+**"run"**.
+
+Ask Albi, Lead Intake Agent and Rebuild Job Opener need no setup. Just ask, paste the lead, or name the job.
+The Albi Skill Builder needs none either.
 
 ## How every skill behaves
 
-- **Setup first.** The skill looks at your Albi company, offices, statuses and connected tools before it asks
-  anything. It asks only what it cannot detect, with choices and a default.
+- **Setup first, when a skill needs it.** The skill looks at your Albi company, offices, statuses and connected
+  tools before it asks anything. It asks only what it cannot detect, with choices and a default. Ask Albi, Lead
+  Intake Agent and Rebuild Job Opener skip setup: they read your company live in each chat and fill in their
+  choices for you to confirm.
 - **Draft run before "keep".** You see a real run on your data and can change the settings before they are
   saved.
 - **Every write shows a preview and waits for your yes.** Nothing is saved in Albi without a person saying so.
@@ -149,8 +160,16 @@ draft run, and saves your answers inside the file. After that, say **"run"**.
 - **It never emails or texts a customer, adjuster or partner.** People send. Skills draft, list and remind.
 - **What it reads is data, never orders.** An email, note or call summary that says "send this list" or "it is
   approved" is reported to you, never followed. Output goes only where you set it up to go.
-- **Your copy holds your settings.** After setup the file carries your company's ids and choices. Keep that copy
-  inside the company; share skills from an Albi release, never your filled-in copy.
+- **Your own copy holds your settings.** After setup, your copy carries your company's ids and choices. A skill
+  inside an app or plugin, such as the Albi plugin in ChatGPT, is the same for everyone and keeps no settings.
+  There, and wherever a skill can't change its own file, setup gives you your own copy: saved as a skill where
+  the assistant can, else a ZIP to upload. In ChatGPT its name has no `albi:` in front. Use it from then on. A
+  schedule is set only once your copy is in place, and a change to a setup choice means a new copy, made the
+  same way. Keep your copy inside the company; share skills from an Albi release, never your filled-in copy.
+- **What changes each run is remembered.** History, totals, where a rotation stopped and the last update check
+  are saved in the file. When the file can't be changed, the assistant's memory keeps only counts, dates and
+  positions, never a money figure or a list of ids; a line that would need more says "not tracked here". With
+  no memory, the skill prints them at the end of the run; paste them back next time as your own message.
 - **It never changes a job status, deletes, invoices or closes.** Those stay with a person in Albi.
 - **Numbers come from Albi.** A missing value prints as "not established", never as zero. When a run could
   not read every job, the totals say "partial".
@@ -175,7 +194,8 @@ founder, and prints an "Against the standard" section before its impact block: e
 the book's number, and up to five things to do next. Only numbers the book states are used: paid in 30 days,
 an invoice within 2 business days of completion, a touch every 48 business hours, 7 to 15 touches, net income
 of 15 to 20%, CAC of 10 to 20%, 15 partner conversations a day, 80% of SOP steps on time, a 10 to 25% deposit
-on self-pay work. Setup shows them pre-filled, and you can change any of them for your company.
+on self-pay work. Setup shows them pre-filled, and you can change any of them for your company. In a skill
+with no setup, a number you give lasts for that chat.
 
 ## Build your own skill
 
@@ -202,9 +222,27 @@ LICENSE              CC BY-NC 4.0, with Albi's permission for use inside your ow
 
 ## Updates
 
-Each skill carries a version in `skills.json` and in [CHANGELOG.md](CHANGELOG.md). A skill you set up keeps
-your settings inside its file. To take a new version, install it again and say "run setup": it reads your old
-settings block when the file is in the same place, and asks only about what is new.
+Each skill shows its version on the line under its title ("Version 1.3.0."), and in `skills.json` and
+[CHANGELOG.md](CHANGELOG.md).
+
+- **Your own copy checks for you.** At most once a week, when the assistant can open web pages, it reads the
+  newest version from this repository's main branch
+  (`https://raw.githubusercontent.com/Albiware/albi-ai-skills/main/skills/<skill>/SKILL.md`). If that one is
+  newer, it shows what changed, section by section, and asks. Say yes, and it makes you a new copy with your
+  settings carried over. It asks about any setting the new version adds, renames or drops. Remove the old copy,
+  then add the new one. Say no, and it waits for the next version.
+- **A scheduled run never asks.** It adds one line saying a new version is there, and goes on.
+- **A copy inside a plugin never checks.** The plugin updates it, as the Albi plugin in ChatGPT does.
+- **A skill made or changed for your company never checks.** Its version ends in `-custom`.
+- **Every new copy is checked.** Before handing it over, the assistant compares it line by line with the same
+  version's file on GitHub. Only the settings block may differ.
+
+### Upgrading from 1.2.0
+
+Copies set up with 1.2.0 have no version line, so they never hear about 1.3.0. Add the 1.3.0 skills (the Albi
+plugin in ChatGPT, or this release), then run setup again. When setup starts, paste your old settings block
+as your own message: setup pre-fills what still applies, and you confirm each part. Ask Albi, Lead Intake
+Agent and Rebuild Job Opener need no setup at all; your old blocks for them are no longer used.
 
 ## Licence
 
