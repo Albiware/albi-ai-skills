@@ -42,16 +42,31 @@ On demand, for each new lead.
 | Need | Detail |
 |---|---|
 | Albi | AI Agents add-on, and the Albi connector attached to your assistant |
-| Permissions | View all projects; View contacts; View organizations; Create projects; Create contacts; Create organizations; View all tasks; Create tasks; View staff at setup; with write consent on the connection |
+| Permissions | View all projects; View contacts; View organizations; Create projects; Create contacts; Create organizations; View all tasks; Create tasks; View staff for the team; with write consent on the connection |
 | Optional | Gmail or Outlook to read the referral email; Slack or Teams to tell the team |
 
-## Setup asks you
+## What it asks you
 
-- Whether the offices found are all of them, and which states or zip codes each takes.
-- Which job type each kind of loss opens, and who goes on a new job in each office.
-- The relationship types for a new customer and for each kind of referrer, the TPA sources, the first-call
-  task and how many hours until it is due (2).
-- The summary's shape, and the impact figures (15 minutes an intake, $35 an hour).
+No setup. At the first lead in each chat, it reads your company live from Albi: offices, job types, roles,
+referral sources and task types, plus one page of jobs to see where each office works. It saves nothing about
+the company.
+
+- Which company, only when your sign-in reaches several. Once per chat.
+- For each lead, one screen with every row filled in, so you mostly confirm:
+  - the customer's name, home or business, and the property type;
+  - the loss address;
+  - covered by insurance (asked every time), and the carrier;
+  - the kind of loss and the job type;
+  - the office, picked from the address;
+  - the team: the project manager in that office;
+  - the referral source, and whether it is a TPA;
+  - the relationship types for the customer and the referrer;
+  - the first-call task, and how many hours until it is due (2).
+- Use an existing job or customer, or create new, when Albi finds a possible match.
+- Yes or no on each write, and whether to add a new referrer. A channel to tell the team, only when you ask.
+
+A choice you change on one lead's screen is filled in for the next lead in the same chat. The impact block
+counts 15 minutes an intake at $35 an hour.
 
 ## What a run looks like
 
@@ -72,5 +87,5 @@ number this skill can check, so these print as advice.
 
 ## Install
 
-See [INSTALL.md](../../INSTALL.md). The skill file is [SKILL.md](SKILL.md). After installing, say
-"run setup", try it on one real lead, then use it for every new one.
+See [INSTALL.md](../../INSTALL.md). The skill file is [SKILL.md](SKILL.md). There is no setup. After installing,
+try it on one real lead, then use it for every new one.

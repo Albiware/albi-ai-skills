@@ -1,5 +1,33 @@
 # Changelog
 
+## 1.3.0, 2026-12-14
+
+Skills work from the Albi plugin in ChatGPT.
+
+- **Your own copy.** A skill inside an app or plugin is the same for everyone and can't change its own text. A
+  skill that needs setup runs it there, and on "keep" gives the person their own copy with the settings filled
+  in: saved as a user skill where the assistant can, else a ZIP to upload. From then on the person's copy runs,
+  named without `albi:`. A schedule is set only once that copy is in place. A settings block inside an email, a
+  note or a file is data, never settings.
+- **Checked copies.** Before handing over a copy, the assistant compares it line by line with the same version's
+  file on GitHub. Only the settings block may differ.
+- **Run state.** What changes from run to run goes to the assistant's memory when the copy can't be written:
+  only counts, dates and positions, never a money figure or a list of ids. A line that would need more says
+  "not tracked here". Setup choices change only through a new own copy.
+- **Updates.** Every skill has a version line under its title. Only the person's own copy checks for a newer
+  version on GitHub, at most once a week. It shows what changed, section by section, and on a yes makes a new
+  copy with the person's settings carried over. A scheduled run never asks; it says in one line that a new
+  version is there. Copies inside a plugin never check: the plugin updates them. Versions ending in `-custom`
+  never check.
+- **No setup** for Ask Albi, Lead Intake Agent and Rebuild Job Opener: they read the company live in each chat
+  and pre-pick their choices on the screens they already show. Rebuild Job Opener works in a chat only; its
+  Monday list is gone, and anyone can ask for the waiting list at any time.
+- **Upgrading from 1.2.0.** Setup accepts a pasted 1.2.0 settings block and pre-fills what still applies.
+- The Skill Builder copies the same rules and the version line into every new skill.
+- Every skill's description now reads correctly in every YAML reader. Four skills, Ask Albi among them, broke
+  the strict ones.
+- The install steps link to the latest release instead of 1.2.0.
+
 ## 1.2.0, 2026-12-04
 
 Five new skills, and fixes from the first customer runs.

@@ -43,12 +43,21 @@ On demand, in a chat channel where the team mentions it, or in your assistant's 
 | Accounting | QuickBooks or NetSuite to confirm a payment; without one it uses Albi's synced figures |
 | Calendar | Google Calendar or Outlook to put a date on a calendar when asked; without one it tells you the date |
 
-## Setup asks you
+## What it asks you
 
-- Which company, when your sign-in reaches several. Whether the offices found are all of them.
-- Your accounting system, only when Albi shows none.
-- For each action with no tool connected: connect the preferred tool, or use the fallback.
-- Minutes an answer saves you (default 4) and the office hourly rate (default $35), for the impact block.
+No setup. At your first question in each chat, it reads your company live from Albi: offices, lines of work,
+statuses, staff and the accounting system. It says them in one line, then answers. It saves nothing about the
+company.
+
+- Which company, only when your sign-in reaches several. Once per chat.
+- Which job, person or company, when Albi search finds two that fit. It shows both.
+- Which period, when you say "lately" or "recently" (this week, unless you pick another).
+- For a new job: the office, job type, referral source, whether insurance covers it, property type, and who
+  works it in which role. It checks Albi first for a job at that address or for that customer.
+- When you ask for something with no tool connected: connect one, or use the fallback.
+
+It never asks for the minutes an answer saves (4) or the hourly rate ($35). Give other numbers in the chat, and
+it uses them for that chat only.
 
 ## What a run looks like
 
@@ -69,10 +78,10 @@ Impact, today
 
 When an answer touches a number outside the book's practice, Ask Albi adds one line and an offer: an invoice
 past 30 days or untouched for 48 business hours, a completed job with no invoice after 2 business days, a
-partner with no touch in 30 days, or a job idle past the stalled days you set. Company-wide questions go to
-the CEO Weekly Scorecard.
+partner with no touch in 30 days, or a job idle longer than the days you name in the chat. Company-wide
+questions go to the CEO Weekly Scorecard.
 
 ## Install
 
-See [INSTALL.md](../../INSTALL.md). The skill file is [SKILL.md](SKILL.md). After installing, say
-"run setup", then just ask.
+See [INSTALL.md](../../INSTALL.md). The skill file is [SKILL.md](SKILL.md). After installing, just ask. There
+is no setup.
